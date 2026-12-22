@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Baffalo Drift</string>
+
+    <string name="app_title">BAFFALO DRIFT</string>
+    <string name="splash_tagline">WATER THE WAY HOME</string>
+    <string name="splash_loading">LOADING...</string>
+
+    <string name="cta_play">PLAY</string>
+    <string name="cta_go">GO</string>
+    <string name="cta_play_again">PLAY AGAIN</string>
+    <string name="cta_next_stage">NEXT STAGE</string>
+    <string name="cta_menu">MENU</string>
+    <string name="cta_levels">LEVELS</string>
+    <string name="cta_rules">RULES</string>
+    <string name="cta_settings">SETTINGS</string>
+    <string name="cta_forecast">FORECAST</string>
+    <string name="cta_lure">LURE</string>
+    <string name="cta_resume">RESUME</string>
+    <string name="cta_restart">RESTART</string>
+    <string name="cta_reset">RESET</string>
+    <string name="cta_keep">KEEP</string>
+
+    <string name="menu_tagline">ROUTE THE WATER - WALK THE HERD</string>
+    <string name="menu_hint">TURN THE WATER DOWNHILL BEFORE IT BURNS AWAY</string>
+    <string name="menu_empty">FIRST TRAIL - TWO PONDS, FOUR BISON</string>
+
+    <string name="label_next">NEXT</string>
+    <string name="label_stars">STARS</string>
+    <string name="label_best_water">BEST WATER</string>
+    <string name="label_water">WATER</string>
+    <string name="label_herd">HERD</string>
+    <string name="label_strain">STRAIN</string>
+    <string name="label_season">SEASON</string>
+    <string name="label_reserve">RESERVE</string>
+    <string name="label_dry_basin">DRY</string>
+    <string name="label_season_green">GREEN</string>
+    <string name="label_season_dry">DRY</string>
+    <string name="label_locked">LOCKED</string>
+    <string name="label_stages">STAGES</string>
+    <string name="label_rules">TRAIL RULES</string>
+    <string name="label_settings">TRAIL SETTINGS</string>
+    <string name="label_assist">AUTO-DROVER</string>
+    <string name="label_trail_notes">TRAIL NOTES</string>
+    <string name="label_pour_unit">+1</string>
+
+    <string name="sluice_open">OPEN</string>
+    <string name="sluice_shut">SHUT</string>
+
+    <string name="game_hint">ADVANCE ONE TURN - WATER FLOWS DOWNHILL</string>
+    <string name="storm_banner">DUST STORM - EVAPORATION DOUBLES</string>
+    <string name="tutorial_hint">TWO PONDS ONLY - KEEP THE NEXT ONE AT THREE OR DEEPER</string>
+
+    <string name="outcome_win">HERD IN THE RESERVE</string>
+    <string name="outcome_strain">THE HERD TURNED AWAY</string>
+    <string name="outcome_dry">THE TRAIL RAN DRY</string>
+    <string name="outcome_season">THE SEASON CLOSED</string>
+
+    <string name="stat_water_left">WATER LEFT</string>
+    <string name="stat_turns_used">TURNS USED</string>
+    <string name="stat_herd_saved">HERD SAVED</string>
+
+    <string name="setting_forecast_numbers">FORECAST NUMBERS</string>
+    <string name="setting_forecast_note">Show projected depths inside the forecast overlay</string>
+    <string name="setting_depth_bands">DEPTH BANDS</string>
+    <string name="setting_depth_note">Draw pond water as one contrast band per unit of depth</string>
+    <string name="setting_reset">RESET PROGRESS</string>
+    <string name="setting_reset_note">Clear stars, water records and every unlocked stage</string>
+
+    <string name="dialog_pause_title">TRAIL PAUSED</string>
+    <string name="dialog_pause_body">The water sits still while the herd waits in the shade.</string>
+    <string name="dialog_reset_title">RESET PROGRESS</string>
+    <string name="dialog_reset_body">Every star and water record is cleared and only the first trail stays unlocked.</string>
+
+    <string name="rule_title_1">POUR</string>
+    <string name="rule_body_1">The allowance is fixed. One tap drops one unit of water into one pond, and the counter never refills on its own.</string>
+    <string name="rule_title_2">FLOW</string>
+    <string name="rule_body_2">An open sluice moves half the difference between two ponds downhill, rounded up, never more than three units in one turn.</string>
+    <string name="rule_title_3">BURN OFF</string>
+    <string name="rule_body_3">Every pond loses a unit each turn. A pond at one or two units loses two, and a dust storm doubles the whole loss.</string>
+    <string name="rule_title_4">THE HERD CHOOSES</string>
+    <string name="rule_body_4">A stop is worth its depth times ten minus three for every step still to walk. The herd moves two animals to the best stop that holds three units or more.</string>
+    <string name="rule_title_5">THE SLUICE GATE</string>
+    <string name="rule_body_5">A shut gate holds water where you poured it. Open it only when the lower pond is short and the upper one can spare the depth.</string>
+
+    <string name="cd_logo">Baffalo Drift emblem</string>
+    <string name="cd_bison">Bison of the herd</string>
+    <string name="cd_leave">Leave the trail</string>
+    <string name="cd_pause">Pause the trail</string>
+    <string name="cd_pour">Pour one unit of water</string>
+    <string name="cd_reserve">The river reserve</string>
+    <string name="cd_sluice">Weathered sluice gate</string>
+    <string name="cd_sage">Sagebrush tuft</string>
+
+    <string name="state_depth">Depth %1$d of %2$d</string>
+    <string name="state_sluice_open">Sluice open</string>
+    <string name="state_sluice_shut">Sluice shut</string>
+    <string name="state_forecast_on">Forecast on</string>
+    <string name="state_forecast_off">Forecast off</string>
+    <string name="state_stage_locked">Stage locked</string>
+    <string name="state_stage_open">Stage unlocked</string>
+    <string name="state_option_on">On</string>
+    <string name="state_option_off">Off</string>
+
+    <string name="value_fraction">%1$d / %2$d</string>
+    <string name="value_plain">%1$d</string>
+    <string name="value_overflow">+%1$d</string>
+    <string name="value_stage">STAGE %1$d</string>
+    <string name="value_lure">LURE %1$d</string>
+    <string name="value_stars_total">%1$d / %2$d</string>
+    <string name="value_rule_index">%1$d</string>
+    <string name="value_stage_water">WATER %1$d</string>
+</resources>
