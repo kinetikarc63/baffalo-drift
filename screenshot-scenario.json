@@ -1,0 +1,98 @@
+{
+  "_canvas": "tapFrac is [0.5 + (x - 540) / 1200, yFromTop / 2400]. The CanvasScaler matches on HEIGHT at 1080x2400 and the capture device presents exactly that, so a canvas unit IS a device pixel and fracY is exact; fracX is solved at the midpoint of the 1080 and 1350 canvas widths so it still lands if the device override is ever dropped. Every figure here is read back out of BfdConfig.cs and each tap is proved to sit at least 24 units inside the box of the control it names, at both widths.",
+  "_walk": "The map is reached through the stage list and the rules sheet rather than straight off PLAY, so the album carries two meta screens as well as the prairie and no frame repeats. Steps 5 to 7 are three different events - a unit poured, a turn resolved, a second turn from a different state - and each one repaints a full-width banner that alternates between soil ink and pond blue, which is what makes them distinct to a capture that deduplicates on the mean grey of a thumbnail.",
+  "_safety": "Both taps on the map aim at slots the generator PINS on every stage: the source basin at the top-left of the grid and the reserve at the bottom-right. Nothing else about a prairie is fixed, so these two are the only coordinates that are safe whatever stage the app resumes on. The idle oracle waits half a minute before it plays anything and every scripted tap resets it, so a scripted press always wins the race and no frame is a result card by accident. waitLoader is on step one only - the brand card is the only loader in the app and every later screen is a panel switch in the same scene.",
+  "steps": [
+    {
+      "waitLoader": true,
+      "wait": 2.5,
+      "shot": "01_MenuScreen",
+      "screen": "menu",
+      "why": "the menu, once the brand card has handed over: the stage standing, the furthest one reached, the drift ribbon and the four routes on"
+    },
+    {
+      "tapFrac": [
+        0.2125,
+        0.6104
+      ],
+      "label": "LEVELS",
+      "control": "menu/StagesKey",
+      "wait": 2.2,
+      "shot": "02_StagesScreen",
+      "screen": "menu",
+      "why": "the stage list: twelve prairies, the open ones rimmed in clay and the rest latched"
+    },
+    {
+      "tapFrac": [
+        0.5,
+        0.8958
+      ],
+      "label": "HOW TO PLAY",
+      "control": "stages/Tab1",
+      "wait": 2.2,
+      "shot": "03_RulesScreen",
+      "screen": "stages",
+      "why": "how to play, four cards with the painted subjects themselves"
+    },
+    {
+      "tapFrac": [
+        0.5,
+        0.7
+      ],
+      "label": "START PLANNING",
+      "control": "rules/StartKey",
+      "wait": 3.2,
+      "shot": "04_GameScreen_Idle",
+      "screen": "rules",
+      "why": "the map opens: basins, sluices, the herd and the ghost marks of the forecast"
+    },
+    {
+      "tapFrac": [
+        0.8125,
+        0.6083
+      ],
+      "label": "POUR INTO THE RESERVE",
+      "control": "game/Basin at the pinned reserve slot",
+      "wait": 2.4,
+      "shot": "05_GameScreen_Poured",
+      "screen": "game",
+      "why": "a unit of the barrel goes into the reserve - the disc grows, the gauge drops, the banner says so in pond blue"
+    },
+    {
+      "tapFrac": [
+        0.5,
+        0.8958
+      ],
+      "label": "ADVANCE TURN",
+      "control": "game/AdvanceKey",
+      "wait": 3,
+      "shot": "06_GameScreen_TurnOne",
+      "screen": "game",
+      "why": "the turn resolves: water runs, the sun takes its share, the herd walks, the banner turns soil brown"
+    },
+    {
+      "tapFrac": [
+        0.5,
+        0.8958
+      ],
+      "label": "ADVANCE TURN",
+      "control": "game/AdvanceKey",
+      "wait": 3,
+      "shot": "07_GameScreen_TurnTwo",
+      "screen": "game",
+      "why": "a second turn from a different state, and the banner flips back to pond blue"
+    },
+    {
+      "tapFrac": [
+        0.825,
+        0.0708
+      ],
+      "label": "PAUSE",
+      "control": "game/PauseKey",
+      "wait": 2.6,
+      "shot": "08_PauseCard",
+      "screen": "game",
+      "why": "the paused card over the map, carrying the live barrel and the turn count"
+    }
+  ]
+}
